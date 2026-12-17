@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCN Collection</title>
+</head>
+<body>
+    <p>Kataloğa yönlendiriliyorsunuz...</p>
+    <script>
+        const catalog = "https://heyzine.com/flip-book/436ccfc35b.html";
+
+        const artists = {
+            "001": 11
+        };
+
+        const id = new URLSearchParams(window.location.search).get("artist");
+
+        const page = Object.hasOwn(artists, id) ? artists[id] : null;
+
+        window.location.replace(
+            page ? catalog + "#page/" + page : catalog
+        );
+    </script>
+</body>
+</html>
