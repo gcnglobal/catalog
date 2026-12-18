@@ -1,27 +1,42 @@
-
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GCN Collection</title>
-</head>
-<body>
-    <p>Kataloğa yönlendiriliyorsunuz...</p>
-    <script>
-        const catalog = "https://heyzine.com/flip-book/436ccfc35b.html";
-
-        const artists = {
-            "001": 11
-        };
-
-        const id = new URLSearchParams(window.location.search).get("artist");
-
-        const page = Object.hasOwn(artists, id) ? artists[id] : null;
-
-        window.location.replace(
-            page ? catalog + "#page/" + page : catalog
-        );
-    </script>
-</body>
-</html>
+<html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>GCN Collection</title></head><body><p>Kataloğa yönlendiriliyorsunuz...</p><script>
+const catalog = "https://heyzine.com/flip-book/436ccfc35b.html";
+const artists = {
+    "001": 11, // Adnan Turani
+    "002": 13, // Ahmet Oran
+    "003": 17, // Akdoğan Topaçlıoğlu
+    "004": 22, // Assim Resuloğlu
+    "005": 24, // Ali Atmaca
+    "006": 26, // Ara Güler
+    "007": 31, // Ayla Turan
+    "008": 41, // Efkan Beyaz
+    "009": 43, // Prof. Dr. Elçin Ünal
+    "010": 49, // Ergin İnan
+    "011": 51, // Filiz Adıgüzel
+    "012": 59, // Füreya Koral
+    "013": 61, // Gülçin Aslandoğan
+    "014": 63, // Haluk Evitan
+    "015": 65, // Hakan Esmer
+    "016": 67, // Hasan Rastgeldi
+    "017": 73, // Hayati Misman
+    "018": 79, // İbrahim Çiftçioğlu
+    "019": 82, // Kadir Akyol
+    "020": 84, // Kemal Tufan
+    "021": 87, // Komet (Gürkan Coşkun)
+    "022": 89, // Mahir Güven
+    "023": 91, // Meltem Akkaya
+    "024": 93, // Mustafa Ayaz
+    "025": 96, // Nejad Melih Devrim
+    "026": 98, // Özdemir Altan
+    "027": 100, // Raşit Altun
+    "028": 102, // Suna Özkalan
+    "029": 109, // Şebnem Yalçın
+    "030": 111, // Şeyma Öngünç
+    "031": 113, // Tanju Yağan
+    "032": 115, // Ülkü Ünal
+    "033": 120, // Yasin Akbaydar
+};
+const id = new URLSearchParams(window.location.search).get("artist");
+const page = Object.prototype.hasOwnProperty.call(artists,id) ? artists[id] : null;
+window.location.replace(page ? catalog + "#page/" + page : catalog);
+</script><noscript><a href="https://heyzine.com/flip-book/436ccfc35b.html">Kataloğu aç</a></noscript></body></html>
